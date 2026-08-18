@@ -58,6 +58,10 @@ Options
   --url URL        Power BI report URL (default: read from config.ini's
                    [powerbi] url setting, falling back to the built-in
                    360 report if config.ini is missing)
+  --browser NAME   Browser to drive: msedge, chrome, or chromium (default:
+                   read from config.ini's [powerbi] browser setting, falling
+                   back to msedge). chromium needs no admin/root rights to
+                   install.
   --timeout MS     Navigation/wait timeout in milliseconds (default: 60000)
   --out FILE       CSV file to write the result to
                    (default: data/results.csv, overwritten each run)
@@ -81,20 +85,23 @@ from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
 CONFIG_PATH = Path(__file__).with_name("config.ini")
 
 
-def _load_url_from_config(default: str) -> str:
-    """Read the report URL from config.ini's [powerbi] url setting, if present."""
+def _config_get(section: str, key: str, default: str) -> str:
+    """Read a single value from config.ini, falling back to `default` if missing."""
     if not CONFIG_PATH.exists():
         return default
     config = configparser.ConfigParser()
     config.read(CONFIG_PATH, encoding="utf-8")
-    return config.get("powerbi", "url", fallback=default)
+    return config.get(section, key, fallback=default)
 
 
-POWERBI_URL = _load_url_from_config(
+POWERBI_URL = _config_get(
+    "powerbi",
+    "url",
     "https://app.powerbi.com/groups/me/apps/551d7ce0-0237-4f1c-9928-c2024459c8ee/"
     "reports/23307175-4d78-4746-8a3c-3384bb79519d/890c2229854a81030663"
-    "?pane=help&experience=power-bi"
+    "?pane=help&experience=power-bi",
 )
+DEFAULT_BROWSER = _config_get("powerbi", "browser", "msedge")
 PROFILE_DIR = Path.home() / ".config" / "powerbi-profile"
 LOGIN_MARKER = "powerbi_logged_in"
 
@@ -710,6 +717,14 @@ def main():
         help="Column name(s) to scrape, space-separated",
     )
     parser.add_argument("--url", default=POWERBI_URL, help="Power BI report URL (default: read from config.ini's [powerbi] url, falling back to the built-in 360 report)")
+    parser.add_argument(
+        "--browser",
+        choices=["msedge", "chrome", "chromium"],
+        default=DEFAULT_BROWSER,
+        help=f"Browser to drive (default: {DEFAULT_BROWSER}, read from config.ini's "
+        "[powerbi] browser setting if present). 'chromium' needs no admin/root rights to "
+        "install, unlike the real 'chrome'/'msedge' system browsers.",
+    )
     parser.add_argument("--timeout", type=int, default=60_000, help="Navigation/wait timeout (ms)")
     parser.add_argument(
         "--out",
@@ -765,16 +780,19 @@ def main():
         args.headless = False
 
     with sync_playwright() as p:
-        context = p.chromium.launch_persistent_context(
+        # channel omitted entirely for "chromium" — it's Playwright's bundled browser, not a channel.
+        launch_kwargs = dict(
             user_data_dir=str(PROFILE_DIR),
             headless=args.headless,
-            channel="msedge",
             args=[
                 "--disable-blink-features=AutomationControlled",
                 "--no-sandbox",
             ],
             viewport={"width": 1600, "height": 1000},
         )
+        if args.browser != "chromium":
+            launch_kwargs["channel"] = args.browser
+        context = p.chromium.launch_persistent_context(**launch_kwargs)
         page = context.new_page()
 
         nav_url = _without_help_pane(args.url)
