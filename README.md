@@ -53,7 +53,6 @@ git-bash:
 python -m venv .venv
 source .venv/Scripts/activate
 pip install -r requirements.txt
-playwright install msedge
 ```
 
 ### macOS
@@ -62,7 +61,6 @@ playwright install msedge
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-playwright install msedge
 ```
 
 ### Linux
@@ -86,11 +84,17 @@ The Power BI report URL lives in `config.ini`:
 ```ini
 [powerbi]
 url = https://app.powerbi.com/...
+browser = msedge
 ```
 
-Edit it to point at a different report. Pass `--url` to override it for a
+Edit `url` to point at a different report. Pass `--url` to override it for a
 single run without touching the file. If `config.ini` is missing, a built-in
 default URL is used.
+
+`browser` sets the browser Playwright drives (`msedge`, `chrome`, or
+`chromium`). Pass `--browser` to override it for a single run. See
+[Browser selection](#browser-selection) below if `msedge`/`chrome` fail to
+install without admin/root rights.
 
 ## First-time login
 
@@ -151,12 +155,18 @@ python powerbi_360.py --raw-dir raw --resume
 | `--raw-dir DIR` | Directory to recursively scan for `.txt`/`.log` files containing lines like `System Serial Number: 951946000252 (host)`; every serial found is processed in bulk (overrides `--serials`; `--serials-file` takes precedence if both are given) |
 | `--resume` | Skip serials already present in `--out` and append new results to it instead of overwriting (lets you stop and re-run later) |
 | `--alert MONTHS` | Number of months ahead to flag the `Alert` column as `Y` (default: `12`) |
-| `--field NAME` | Column/field name(s) to scrape, space-separated for multiple (default: Part Number, Status, Hw End Of Support Date, Hw Or Sw Service Or Warranty End Date, Hardware Service End Date, Software Service End Date) |
+| `--field NAME` | Column/field name(s) to scrape, space-separated for multiple (default: Part Number, Status, Owner Customer Name, Hw End Of Support Date, Hw Or Sw Service Or Warranty End Date, Hardware Service End Date, Software Service End Date) |
 | `--verbose` | Show detailed step-by-step progress logs (default: minimal, one line per serial with success/failure) |
 | `--url URL` | Power BI report URL (default: read from `config.ini`'s `[powerbi] url`, falling back to the built-in 360 report) |
+| `--browser NAME` | Browser to drive: `msedge`, `chrome`, or `chromium` (default: read from `config.ini`'s `[powerbi] browser`, falling back to `msedge`) |
 | `--timeout MS` | Navigation/wait timeout in milliseconds (default: `60000`) |
 | `--out FILE` | CSV file to write results to (default: `data/results.csv`, overwritten each run; use `''` to disable) |
 | `--out-text FILE` | Text file to write results to (default: `data/results.txt`, overwritten each run; use `''` to disable) |
+
+## Browser selection
+
+By default the script drives Microsoft Edge (`--browser msedge`). `chrome` is
+also supported.
 
 ## Output
 
