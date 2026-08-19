@@ -135,13 +135,21 @@ python powerbi_360.py --raw-dir raw
 `--serials-file` overrides `--serials` if both are given; `--raw-dir` overrides
 `--serials` too but `--serials-file` wins if both are given.
 
-If a run gets interrupted (or you just want to add more serials later), add
-`--resume` to skip any serial already present in `--out` and append new results
-to it instead of overwriting:
+`--out`/`--out-text` are rewritten after every serial (not just at the end),
+so if a run gets interrupted partway through, the results already pulled are
+still on disk.
+
+By default, serials already present in `--out` are skipped and new results are
+appended to it instead of overwriting — so if a run gets interrupted (or you
+just want to add more serials later), just re-run and it picks up where it
+left off:
 
 ```bash
-python powerbi_360.py --raw-dir raw --resume
+python powerbi_360.py --raw-dir raw
 ```
+
+Pass `--force-update` to re-scrape the given serial(s) even if already present
+in `--out`, replacing their existing row (other serials' rows are kept).
 
 ## Options
 
@@ -153,15 +161,16 @@ python powerbi_360.py --raw-dir raw --resume
 | `--serials NUMBER` | Serial number(s) to select, comma-separated for bulk mode (default: `792349000111`) |
 | `--serials-file FILE` | Text file with one serial per line to process in bulk (overrides `--serials`) |
 | `--raw-dir DIR` | Directory to recursively scan for `.txt`/`.log` files containing lines like `System Serial Number: 951946000252 (host)`; every serial found is processed in bulk (overrides `--serials`; `--serials-file` takes precedence if both are given) |
-| `--resume` | Skip serials already present in `--out` and append new results to it instead of overwriting (lets you stop and re-run later) |
+| `--append` | Skip serials already present in `--out` and append new results to it instead of overwriting (default) |
+| `--force-update` | Re-scrape serials even if already present in `--out`, replacing their existing row (other serials already in `--out` are kept) |
 | `--alert MONTHS` | Number of months ahead to flag the `Alert` column as `Y` (default: `12`) |
 | `--field NAME` | Column/field name(s) to scrape, space-separated for multiple (default: Part Number, Status, Owner Customer Name, Hw End Of Support Date, Hw Or Sw Service Or Warranty End Date, Hardware Service End Date, Software Service End Date) |
 | `--verbose` | Show detailed step-by-step progress logs (default: minimal, one line per serial with success/failure) |
 | `--url URL` | Power BI report URL (default: read from `config.ini`'s `[powerbi] url`, falling back to the built-in 360 report) |
 | `--browser NAME` | Browser to drive: `msedge`, `chrome`, or `chromium` (default: read from `config.ini`'s `[powerbi] browser`, falling back to `msedge`) |
 | `--timeout MS` | Navigation/wait timeout in milliseconds (default: `60000`) |
-| `--out FILE` | CSV file to write results to (default: `data/results.csv`, overwritten each run; use `''` to disable) |
-| `--out-text FILE` | Text file to write results to (default: `data/results.txt`, overwritten each run; use `''` to disable) |
+| `--out FILE` | CSV file to write results to (default: `data/results.csv`; new serials are appended unless `--force-update` is passed, use `''` to disable) |
+| `--out-text FILE` | Text file to write results to (default: `data/results.txt`; new serials are appended unless `--force-update` is passed, use `''` to disable) |
 
 ## Browser selection
 
@@ -171,5 +180,9 @@ also supported.
 ## Output
 
 Each run backs up the existing `data/` folder to `backup/data_<timestamp>/`
-before overwriting `data/results.csv` and `data/results.txt` with the new
-results (one header + one row per serial processed).
+before processing any serials. `data/results.csv` and `data/results.txt` are
+then (re)written after every serial finishes — not just once at the end —
+so an interrupted run still leaves the completed rows on disk. By default,
+serials already in the output files are skipped and new results are appended
+to them; pass `--force-update` to re-scrape and refresh specific serials
+instead (other serials already in the file are left untouched).

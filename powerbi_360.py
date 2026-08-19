@@ -37,9 +37,11 @@ Options
   --no-headless    Run with a visible browser window
   --verbose        Show detailed step-by-step progress logs (default: minimal
                    output, one line per serial with success/failure)
-  --resume         Skip serials already present in --out and append new
+  --append         Skip serials already present in --out and append new
                    results to it instead of overwriting, so you can stop and
-                   re-run later and pick up where you left off
+                   re-run later and pick up where you left off (default)
+  --force-update   Re-scrape serials even if already present in --out,
+                   replacing their existing row (other serials' rows are kept)
   --alert MONTHS   Number of months ahead to flag the Alert column as 'Y'
                    (default: 12)
   --serials NUMBER Serial number(s) to select in the SERIAL NUMBER slicer,
@@ -579,7 +581,6 @@ def save_result(path: str, results_list: list[dict]):
         writer.writerow(headers)
         for results in results_list:
             writer.writerow([results.get(h, "") for h in headers])
-    print(f"[+] Wrote result -> {path}")
 
 
 def save_result_text(path: str, results_list: list[dict]):
@@ -597,7 +598,6 @@ def save_result_text(path: str, results_list: list[dict]):
         fh.write(separator + "\n")
         for row in value_rows:
             fh.write("".join(v.ljust(w) for v, w in zip(row, widths)).rstrip() + "\n")
-    print(f"[+] Wrote result -> {path}")
 
 
 ALERT_DATE_FIELDS = [
@@ -672,10 +672,19 @@ def main():
     parser.add_argument("--no-headless", dest="headless", action="store_false", help="Run with a visible browser window")
     parser.add_argument("--verbose", action="store_true", help="Show detailed step-by-step progress logs (default: minimal output)")
     parser.add_argument(
-        "--resume",
+        "--append",
+        dest="append",
         action="store_true",
+        default=True,
         help="Skip serials already present in --out and append new results to it instead of "
-        "overwriting, so you can stop and re-run later and pick up where you left off",
+        "overwriting, so you can stop and re-run later and pick up where you left off (default)",
+    )
+    parser.add_argument(
+        "--force-update",
+        dest="append",
+        action="store_false",
+        help="Re-scrape serials even if already present in --out, replacing their existing row "
+        "(other serials already in --out are kept)",
     )
     parser.add_argument(
         "--alert",
@@ -758,23 +767,32 @@ def main():
         serials = [s.strip() for s in args.serials.split(",") if s.strip()]
 
     existing_results = []
-    if args.resume:
+    if args.out:
+        existing_results = load_existing_results(args.out)
+
+    if args.append:
         if not args.out:
-            print("[!] --resume requires --out to track already-processed serials — ignoring --resume.")
+            print("[!] --append requires --out to track already-processed serials — ignoring --append.")
         else:
-            existing_results = load_existing_results(args.out)
             done_serials = {r["Serial Number"] for r in existing_results}
             before = len(serials)
+            skipped_serials = [s for s in serials if s in done_serials]
             serials = [s for s in serials if s not in done_serials]
             skipped = before - len(serials)
             if skipped:
-                print(f"[*] Resuming: skipping {skipped} serial(s) already in {args.out}")
+                print(f"[*] Appending: skipping {skipped} serial(s) already in {args.out}")
+                print(f"    Skipped: {', '.join(skipped_serials)}")
             if not serials:
                 print("[*] All serials already processed — nothing to do.")
                 sys.exit(0)
 
     backup_data_folder()
     PROFILE_DIR.mkdir(parents=True, exist_ok=True)
+
+    if args.out:
+        print(f"[*] Writing results to -> {args.out}")
+    if args.out_text:
+        print(f"[*] Writing results to -> {args.out_text}")
 
     if args.login and args.headless:
         print("[*] --login requires a visible browser – ignoring --headless.")
@@ -834,17 +852,20 @@ def main():
                 print(f"[+] Serial '{serial}': success")
             else:
                 print(f"[!] Serial '{serial}': not found — recorded with blank fields")
+            # Replace any existing row for this serial (e.g. --force-update refreshing
+            # an already-scraped serial) instead of duplicating it.
+            all_results = [r for r in all_results if r.get("Serial Number") != serial]
             all_results.append(result)
+
+            # Write after every serial (not just at the end) so an interruption
+            # doesn't lose already-pulled data.
+            if args.out:
+                save_result(args.out, all_results)
+            if args.out_text:
+                save_result_text(args.out_text, all_results)
 
         if not all_results:
             print("[!] No results collected.")
-            context.close()
-            sys.exit(1)
-
-        if args.out:
-            save_result(args.out, all_results)
-        if args.out_text:
-            save_result_text(args.out_text, all_results)
 
         context.close()
 
