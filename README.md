@@ -116,8 +116,7 @@ default URL is used.
 
 `browser` sets the browser Playwright drives (`msedge`, `chrome`, or
 `chromium`). Pass `--browser` to override it for a single run. See
-[Browser selection](#browser-selection) below if `msedge`/`chrome` fail to
-install without admin/root rights.
+[Browser selection](#browser-selection)
 
 ## First-time login
 
