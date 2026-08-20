@@ -12,7 +12,7 @@ window.
 This is a Python script — Python 3.9+ must be installed first.
 
 - **Windows**: download the installer from [python.org/downloads](https://www.python.org/downloads/)
-  (check "Add python.exe to PATH" during install), or `winget install Python.Python.3`.
+  (check "Add python.exe to PATH" during install).
 - **macOS**: `brew install python3`, or download from [python.org/downloads](https://www.python.org/downloads/).
 - **Linux**: usually preinstalled; otherwise use your package manager, e.g.
   `sudo apt install python3 python3-venv` (Debian/Ubuntu).
@@ -44,7 +44,6 @@ PowerShell / cmd:
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-playwright install msedge
 ```
 
 git-bash:
@@ -76,6 +75,30 @@ playwright install-deps  # installs OS packages Playwright's browsers need
 All commands below (`python powerbi_360.py ...`) are the same on every OS once
 the virtual environment is activated — just use `python3` instead of `python`
 on macOS/Linux if `python` isn't mapped to Python 3.
+
+### Activating the venv in new terminal sessions
+
+Activation only lasts for the current terminal session — every time you open
+a **new** terminal (or close and reopen it), you need to re-activate the venv
+before running the script again:
+
+```powershell
+# Windows PowerShell / cmd
+.venv\Scripts\activate
+```
+
+```bash
+# Windows git-bash
+source .venv/Scripts/activate
+```
+
+```bash
+# macOS / Linux
+source .venv/bin/activate
+```
+
+You'll know it's active when the prompt is prefixed with `(.venv)`. Run this
+from the project's root folder (where `.venv` was created).
 
 ## Configuration
 
