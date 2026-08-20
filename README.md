@@ -150,7 +150,7 @@ python powerbi_360.py --serials 792349000111,951946000252
 python powerbi_360.py --serials-file serials.txt
 
 # or by scanning a directory of raw text/log files (e.g. saved `sysconfig -a`
-# output) for lines like "System Serial Number: 951946000252 (prlpr01)" —
+# output) for lines like "System Serial Number: 951946000252 (node01)" —
 # searches recursively for .txt and .log files
 python powerbi_360.py --raw-dir raw
 ```
