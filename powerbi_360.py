@@ -2,7 +2,7 @@
 powerbi_360.py
 --------------
 Selects a serial number in the SERIAL NUMBER slicer of a Power BI report and
-scrapes the resulting table row (Part Number, Status, warranty/support dates,
+scrapes the resulting table row (Ph6, Status, warranty/support dates,
 etc.), plus a computed Alert column, to CSV/text output files.
 
 Usage
@@ -54,7 +54,7 @@ Options
                    every serial found is processed in bulk (overrides --serials;
                    --serials-file takes precedence if both are given)
   --field NAME     Column/field name(s) to scrape, space-separated for multiple
-                   (default: Part Number, Status, Owner Customer Name, Hw End Of Support Date,
+                   (default: Ph6, Status, Owner Customer Name, Hw End Of Support Date,
                    Hw Or Sw Service Or Warranty End Date, Hardware Service End Date,
                    Software Service End Date)
   --url URL        Power BI report URL (default: read from config.ini's
@@ -716,7 +716,7 @@ def main():
         "--field",
         nargs="+",
         default=[
-            "Part Number",
+            "Ph6",
             "Status",
             "Owner Customer Name",
             "Hw End Of Support Date",

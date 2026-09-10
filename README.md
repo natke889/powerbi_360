@@ -1,7 +1,7 @@
 # powerbi_360
 
 Automates selecting a serial number in the "Serial Number" slicer of a Power BI
-report and scrapes fields (Part Number, Status, warranty/support dates, etc.)
+report and scrapes fields (Ph6, Status, warranty/support dates, etc.)
 from the resulting table, saving the results to CSV/text files. Each row also
 gets an `Alert` column: `Y` if any of the support/warranty/service dates falls
 within the next 12 months, otherwise `N`. Use `--alert MONTHS` to change that
@@ -186,7 +186,7 @@ in `--out`, replacing their existing row (other serials' rows are kept).
 | `--append` | Skip serials already present in `--out` and append new results to it instead of overwriting (default) |
 | `--force-update` | Re-scrape serials even if already present in `--out`, replacing their existing row (other serials already in `--out` are kept) |
 | `--alert MONTHS` | Number of months ahead to flag the `Alert` column as `Y` (default: `12`) |
-| `--field NAME` | Column/field name(s) to scrape, space-separated for multiple (default: Part Number, Status, Owner Customer Name, Hw End Of Support Date, Hw Or Sw Service Or Warranty End Date, Hardware Service End Date, Software Service End Date) |
+| `--field NAME` | Column/field name(s) to scrape, space-separated for multiple (default: Ph6, Status, Owner Customer Name, Hw End Of Support Date, Hw Or Sw Service Or Warranty End Date, Hardware Service End Date, Software Service End Date) |
 | `--verbose` | Show detailed step-by-step progress logs (default: minimal, one line per serial with success/failure) |
 | `--url URL` | Power BI report URL (default: read from `config.ini`'s `[powerbi] url`, falling back to the built-in 360 report) |
 | `--browser NAME` | Browser to drive: `msedge`, `chrome`, or `chromium` (default: read from `config.ini`'s `[powerbi] browser`, falling back to `msedge`) |
