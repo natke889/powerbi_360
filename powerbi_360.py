@@ -164,6 +164,26 @@ def is_session_saved() -> bool:
 
 _SERIAL_NUMBER_LINE = re.compile(r"System Serial Number:\s*(\S+)", re.I)
 
+_BOM_ENCODINGS = [
+    (b"\xff\xfe", "utf-16-le"),
+    (b"\xfe\xff", "utf-16-be"),
+    (b"\xef\xbb\xbf", "utf-8-sig"),
+]
+
+
+def _read_text_any_encoding(path: Path) -> str:
+    """Read a text file, auto-detecting UTF-16/UTF-8 BOMs (e.g. console
+    captures saved as UTF-16 by some terminal emulators), falling back to
+    plain UTF-8 if no BOM is present."""
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return ""
+    for bom, encoding in _BOM_ENCODINGS:
+        if data.startswith(bom):
+            return data.decode(encoding, errors="ignore")
+    return data.decode("utf-8", errors="ignore")
+
 
 def extract_serials_from_raw_dir(raw_dir: str) -> list[str]:
     """Recursively scan raw_dir for .txt/.log files and pull out every serial
@@ -177,10 +197,7 @@ def extract_serials_from_raw_dir(raw_dir: str) -> list[str]:
     for path in sorted(Path(raw_dir).rglob("*")):
         if not path.is_file() or path.suffix.lower() not in (".txt", ".log"):
             continue
-        try:
-            text = path.read_text(encoding="utf-8", errors="ignore")
-        except OSError:
-            continue
+        text = _read_text_any_encoding(path)
         for match in _SERIAL_NUMBER_LINE.finditer(text):
             serial = match.group(1).strip()
             if serial and serial not in seen:
