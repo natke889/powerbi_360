@@ -1,0 +1,1883 @@
+PROFILE FOR STORAGE ARRAY: E2812-GMM-Jer (7/6/25, 3:17:02 AM UTC)
+
+
+NOTES:
+   Storage capacity units in this report are base 2 values (KB = 1024 bytes, MB = 1024 KB, GB = 1024 MB, TB = 1024 GB)
+
+STORAGE ARRAY------------------------------
+
+
+   STORAGE ARRAY INFORMATION AND SETTINGS                                       
+   Storage array world-wide identifier (ID):  6D039EA0009CD63A0000000064A3821B  
+   Chassis Serial Number:                     792242000748                      
+   Event configuration data version:          183#NTAP_1174_3                   
+
+
+   CACHE SETTINGS                             
+      Start demand cache flushing at:  80%    
+      Cache block size:                32 KB  
+
+
+   Host connectivity reporting:                        Enabled    
+   Automatic load balancing:                           Enabled    
+   PQ validate on reconstruct for hard disk drives:    Enabled    
+   PQ validate on reconstruct for solid state drives:  Disabled   
+   Media scan frequency:                               30 days    
+   Failover alert delay:                               5 minutes  
+   Resource-provisioned volumes:                       Enabled    
+
+
+   AUTOSUPPORT SUMMARY                           
+   Status:               Enabled                 
+                                                 
+   Schedule information                          
+      Daily schedule:    10:24 AM                
+      Weekly schedule:   09:08 AM on Wednesdays  
+
+
+   ACCESS MANAGEMENT                               
+   Directory Services:           Not Configured    
+   SAML Authentication:          Not Configured    
+   Current authentication type:  Local user roles  
+   Legacy management interface:  On                
+
+
+   iSCSI SETTINGS                                                                                      
+      Target name:                       iqn.1992-08.com.netapp:2804.6d039ea0009cd63a0000000064a3821b  
+      Target alias:                                                                                    
+      Target authentication:             None                                                          
+         CHAP secret defined:            No                                                            
+      Target discovery                                                                                 
+         iSNS server registration:       Disabled                                                      
+            Registration state:          Disabled                                                      
+            IPv4 Configuration:          DHCP                                                          
+            IPv4 IP address:             0.0.0.0                                                       
+            IPv6 IP address:             0:0:0:0:0:0:0:0                                               
+            TCP listening port:          3205                                                          
+            Unnamed discovery sessions:  Allow                                                         
+
+   CONTROLLER HEALTH IMAGE                                                         
+      Tag:                  0 (no valid controller health image currently exists)  
+      Time collected:       Not applicable                                         
+      Retrieved:            Not applicable                                         
+
+
+   STORAGE SUMMARY                         
+   Disk pools:                    1        
+      Volumes on Disk Pools:      1        
+   Volume groups:                 0        
+   Access volumes:                1        
+   Thick Volumes (Used/Allowed):  1 / 512  
+      Base:                       1        
+      Repository:                 0        
+   Thin Volumes (Used/Allowed):   0 / 512  
+
+
+   SSD CACHE                                               
+      Total volumes using SSD cache:         0             
+      Maximum system-wide capacity allowed:  3,725.290 GB  
+
+
+   COPY SERVICES SUMMARY                          
+   Volume copies:                              0  
+   Snapshot Groups:                            0  
+   Snapshot Images:                            0  
+   Snapshot Volumes:                           0  
+   Snapshot Consistency Groups:                0  
+   Member Volumes:                             0  
+   Asynchronous Mirroring                         
+      Asynchronous mirror consistency groups:  0  
+      Asynchronous mirrored pairs:             0  
+   Remote Volume Mirroring mirrored pairs:     0  
+
+
+   HOST ASSIGNMENT SUMMARY                                           
+   Access volume:           LUN 7 (See Storage &gt; Hosts for details)  
+   Default host OS:         Factory Default (Host OS index 0)        
+   Assigned volumes:        2                                        
+   Unassigned volumes:      0                                        
+                                                                     
+
+
+   HARDWARE SUMMARY                                                         
+   Shelves:                                1                                
+      System configured to use batteries:  Yes                              
+                                                                            
+   Controllers:                            2                                
+      Redundancy mode:                     Duplex (dual controllers)        
+                                                                            
+   Drives:                                 12                               
+      Current drive media types:           Hard Disk Drive (12)             
+      Current drive interface type(s):     Serial Attached SCSI (SAS) (12)  
+      Total hot spare drives:              0                                
+         Standby:                          0                                
+         In use:                           0                                
+                                                                            
+   Drive security key identifier:          None                             
+
+
+   FEATURES SUMMARY                                              
+   Feature enable identifier:  3130303733363630303736366444FA3E  
+   Feature pack:               E2800                             
+   Feature pack sub-model ID:  322                               
+
+
+   Additional feature information                                     
+      Snapshot groups allowed per base volume (see note below):  4    
+      Volume assignments per host or host cluster:               256  
+
+   Note: If a volume is a member of a snapshot consistency group, that membership (member volume) counts against both the overall snapshot group limit and snapshot group per base volume limit.
+
+
+   FIRMWARE INVENTORY                                                  
+   Storage Array                                                       
+      Report Date:                             7/6/25, 3:17:01 AM UTC  
+      Storage Array Name:                      E2812-GMM-Jer           
+      Current SANtricity OS Software Version:  11.70.5                 
+         Management Software Version:          11.75.00.9003           
+         Controller Firmware Version:          08.75.00.00             
+         Supervisor Software Version:          08.75.00.00             
+         IOM (ESM) Version:                    11.74.0G00.0004         
+      Current NVSRAM Version:                  N280X-875834-D01        
+      Staged SANtricity OS Software Version:   None                    
+      Staged NVSRAM Version:                   None                    
+                                                                       
+   Controllers                                                         
+      Location:                                Shelf 99, Bay A         
+      Current Firmware Version:                08.75.00.00             
+      Current NVSRAM Version:                  N280X-875834-D01        
+      Current Supervisor Software Version:     08.75.00.00             
+      Board ID:                                2804                    
+      Manufacturer sub-model ID:               322                     
+                                                                       
+      Location:                                Shelf 99, Bay B         
+      Current Firmware Version:                08.75.00.00             
+      Current NVSRAM Version:                  N280X-875834-D01        
+      Current Supervisor Software Version:     08.75.00.00             
+      Board ID:                                2804                    
+      Manufacturer sub-model ID:               322                     
+                                                                       
+   Power Supplies                                                      
+      Location:                                Shelf 99 Left           
+      Firmware Version:                        01.11                   
+                                                                       
+      Location:                                Shelf 99 Right          
+      Firmware Version:                        01.11                   
+                                                                       
+   Drive     
+      Location:            Manufacturer:     Product ID:         Drive Type:     Capacity:        Drive Firmware:  
+      Shelf 99, Bay 0      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 1      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 2      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 3      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 4      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 5      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 6      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 7      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 8      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 9      HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 10     HGST              HUS728T8TAL5204     SAS             7,319.851 GB     NE01             
+      Shelf 99, Bay 11     HGST              HUS728T8TAL5204     SAS             7,324.851 GB     NE01             
+
+   SNMP SUMMARY                            
+      Total SNMP Communities:           0  
+      Total SNMP Users:                 0  
+      Total SNMP Trap Destinations:     0  
+
+   SNMP DETAILS  
+   System Variables        
+      Name:          None  
+      Contact:       None  
+      Location:      None  
+
+DISK POOLS------------------------------
+
+SUMMARY
+
+   Total Disk Pools: 1
+   Total Capacity: 56.308 TB Usable, 25.000 TB Used
+   Total Free Capacity: 31.308 TB
+   Status: 1 Optimal, 0 Non Optimal
+
+   Name     Status     Usable Capacity     Used Capacity     Free Capacity     Preservation Capacity     Drive/Media Type      Volumes     Secure Capable     DA Capable     
+   pool0    Optimal    56.308 TB           25.000 TB (44%)   31.308 TB         7,317.500 GB(1 Drive)     SAS, Hard Disk Drive  1           No                 Yes            
+
+DETAILS
+
+
+   Name:  pool0  
+
+
+      Status:                                        Optimal                
+                                                                            
+      Total capacity:                                63.454 TB              
+         Preservation capacity:                      7,317.500 GB(1 Drive)  
+         Usable capacity:                            56.308 TB              
+         Unusable capacity:                          0.000 MB               
+                                                                            
+      Used capacity:                                 25.000 TB              
+         Volumes:                                    (1), 25.000 TB         
+         Repositories:                               (0), 0.000 MB          
+      Free Capacity:                                 (1), 31.308 TB         
+      Percent full:                                  44%                    
+                                                                            
+      Thin Provisioning                                                     
+         Total physical (repository) capacity:       0.000 MB               
+         Total physical (repository) capacity used:  0.000 MB               
+         Over-provisioned:                           0%                     
+
+
+      Current owner:  Controller in bay A  
+
+      Quality of Service (QoS) Attributes
+
+         Drive media type:              Hard Disk Drive  
+         Drive interface type:          SAS              
+         Volume block sizes supported:  512              
+         Shelf loss protection:         No               
+         Secure-Capable:                No               
+         Secure-Enabled:                No               
+                                                         
+         Data Assurance (DA) capable:   Yes              
+         DA enabled volume present:     Yes              
+
+      Remaining capacity notification settings
+
+         Critical notification:       When 85% of usable capacity is reached  
+         Early warning notification:  Disabled                                
+
+      Priority settings
+
+         Background priority:  Low      
+         Degraded priority:    High     
+         Critical priority:    Highest  
+
+      Associated volumes
+
+
+         Volume               Capacity         DA Enabled  
+         veeam_gmm_jer        25.000 TB        Yes         
+                                                           
+
+
+      Associated drives - present (in piece order)
+
+
+         Shelf  Bay  
+         99     0    
+         99     1    
+         99     2    
+         99     3    
+         99     4    
+         99     5    
+         99     6    
+         99     7    
+         99     8    
+         99     9    
+         99     10   
+
+
+
+VOLUME GROUPS------------------------------
+
+SUMMARY
+
+   Total Volume Groups: 0
+   Total Capacity: 0.000 MB Usable, 0.000 MB Used
+   Total Free Capacity: 0.000 MB
+   Status: 0 Optimal, 0 Non Optimal
+
+   Name     Status     Usable Capacity     Used Capacity     Free Capacity     RAID Level     Drive/Media Type     Volumes     Secure Capable     DA Capable     
+
+THICK/THIN VOLUMES------------------------------
+
+SUMMARY
+
+   Number of volumes: 1
+
+
+   Name           Thin Provisioned     SSD Cache     Status     Capacity     Accessible by     Source           
+   veeam_gmm_jer  No                   No            Optimal    25.000 TB    Host veeam_host   Disk Pool pool0  
+
+DETAILS
+
+
+   Volume name:                      veeam_gmm_jer                                    
+                                                                                      
+      Volume status:                 Optimal                                          
+      Thin provisioned:              No                                               
+                                                                                      
+      Capacity:                      25.000 TB                                        
+      Volume world-wide identifier:  6d:03:9e:a0:00:9a:ad:a4:00:00:00:ee:64:a3:b9:b4  
+      Extended unique identifier:    Not Applicable                                   
+      Subsystem ID (SSID):           0                                                
+      Associated disk pool:          pool0                                            
+      RAID level:                    Pool (RAID 6)                                    
+                                                                                      
+      LUN:                           1                                                
+      Accessible By:                 Host veeam_host                                  
+                                                                                      
+      Drive media type:              Hard Disk Drive                                  
+      Drive interface type:          SAS                                              
+      Physical block size:           512 bytes                                        
+      Logical sector size:           512 bytes                                        
+      Shelf loss protection:         No                                               
+                                                                                      
+      Secure-Enabled:                No                                               
+                                                                                      
+      Data Assurance (DA) enabled:   Yes                                              
+                                                                                      
+      Preferred owner:               Controller in bay A                              
+      Current owner:                 Controller in bay A                              
+
+
+      Segment size:                                          128 KB          
+         Capacity reserved for future segment size changes:  No              
+         Maximum future segment size:                        Not applicable  
+                                                                             
+      SSD Cache:                                             Disabled        
+
+
+      Read cache:                            Enabled          
+      Write cache:                           Enabled          
+         Write cache without batteries:      Disabled         
+         Write cache with mirroring:         Enabled          
+      Flush write cache after (in seconds):  10.00            
+      Dynamic cache read prefetch:           Disabled         
+                                                              
+      Enable background media scan:          Enabled          
+      Media scan with redundancy check:      Enabled          
+                                                              
+      Pre-Read redundancy check:             Disabled         
+                                                              
+      Assigned cache pool:                   All cache pools  
+
+Missing Volumes
+
+   Number of missing volumes: 0
+
+SSD CACHE------------------------------
+
+SUMMARY
+
+   Total SSD Cache: 0 Used, 1 Allowed
+   Type: Read
+   Maximum system-wide capacity allowed: 3,725.290 GB
+   Number Of Volumes Using SSD Cache: 0
+
+   Name     Status     Maximum Allowed Capacity     Current Capacity     Additional Allowed Capacity     Total Volumes     Secure Capable     DA Capable     
+
+
+DETAILS
+
+Storage Array E2812-GMM-Jer
+|- Total Unconfigured Capacity (7,324.852 GB)
+|- SSD Cache
+|- Disk Pools
+| |- Disk Pool pool0
+| | |- Volume veeam_gmm_jer (25.000 TB)
+| | |- Free Capacity (31.308 TB)
+|- Snapshot Consistency Groups
+|- Asynchronous Mirror Consistency Groups
+VOLUME COPIES------------------------------
+
+   Number of copies: 0
+
+SNAPSHOT GROUPS-----------------------------
+
+   Total Snapshot groups: 0
+
+DETAILS
+
+SNAPSHOT IMAGES------------------------------
+
+SUMMARY
+
+   Total Snapshot Images: 0
+
+DETAILS
+
+SNAPSHOT VOLUMES------------------------------
+
+   Total Snapshot Volumes: 0
+
+DETAILS
+
+SNAPSHOT CONSISTENCY GROUPS------------------------------
+
+
+Total Snapshot Consistency Groups:  0  
+
+DETAILS
+
+SNAPSHOT SNAPSHOT CONSISTENCY GROUP MEMBER VOLUMES-----------------------------
+
+   Total Snapshot groups: 0
+
+DETAILS
+
+HOST-TO-VOLUME ASSIGNMENTS-------------------
+
+
+   Volume Name    LUN  Controller  Accessible by         Volume status  DA Enabled  Volume Capacity  Type      
+   Access Volume  7    A,B         Default Host Cluster  Optimal        NA                           Access    
+   veeam_gmm_jer  1    A           Host veeam_host       Optimal        Yes         25.000 TB        Standard  
+
+
+   TOPOLOGY DEFINITIONS                                                              
+                                                                                     
+      STORAGE ARRAY                                                                  
+         Default type:                    Factory Default                            
+         Default Host Cluster                                                        
+                                                                                     
+         Host:                            veeam_host                                 
+            Host type:                    Windows (clustered or non-clustered)       
+            Interface type:               iSCSI                                      
+               Initiator:                 iqn.1991-05.com.microsoft:eid-backup-prod  
+               Alias:                     None                                       
+               Label:                     veeam_host_1                               
+               CHAP secret:               None                                       
+            Data Assurance (DA) capable:  Yes                                        
+            Large sector size supported:  No                                         
+
+   NVSRAM HOST TYPE DEFINITIONS
+
+   NOTE: The following indexes are not used: 3 - 5, 11 - 14, 16, 19 - 21, 25, 30 - 63
+
+
+                                         ALUA/AVT STATUS  IMPLICIT FAILBACK  AUTOMATIC LOAD BALANCING  HOST CONNECTIVITY REPORTING  ASSOCIATED INDEX  
+   AIX MPIO                              Disabled         Not Supported      Not Supported             Not Supported                9                 
+   ATTO Cluster (all operating systems)  Enabled          Not Supported      Not Supported             Not Supported                29                
+   Factory Default                       Enabled          Not Supported      Not Supported             Not Supported                0 (Default)       
+   FlexArray (ALUA)                      Enabled          Not Supported      Not Supported             Not Supported                26                
+   HP-UX                                 Enabled          Not Supported      Not Supported             Not Supported                15                
+   IBM SVC                               Enabled          Not Supported      Not Supported             Not Supported                18                
+   Linux (ATTO)                          Enabled          Not Supported      Not Supported             Not Supported                24                
+   Linux (MPP/RDAC)                      Disabled         Not Supported      Not Supported             Not Supported                6                 
+   Linux (Veritas DMP)                   Enabled          Not Supported      Not Supported             Not Supported                27                
+   Linux DM-MP (Kernel 3.10 or later)    Enabled          Supported          Supported                 Supported                    28                
+   Linux DM-MP (Kernel 3.9 or earlier)   Enabled          Not Supported      Not Supported             Not Supported                7                 
+   Mac OS (ATTO)                         Enabled          Not Supported      Not Supported             Not Supported                22                
+   Solaris (v11 or later)                Enabled          Not Supported      Not Supported             Not Supported                17                
+   Solaris (version 10 or earlier)       Disabled         Not Supported      Not Supported             Not Supported                2                 
+   VMware ESXi                           Enabled          Supported          Supported                 Supported                    10                
+   Windows (ATTO)                        Enabled          Not Supported      Not Supported             Not Supported                23                
+   Windows (clustered or non-clustered)  Enabled          Supported          Supported                 Supported                    1                 
+   Windows Clustered (deprecated)        Enabled          Supported          Supported                 Supported                    8                 
+
+CONTROLLERS------------------------------
+   Number of controllers: 2
+
+      Controller in Shelf 99, Bay A
+       
+
+         Status:                       Online                          
+                                                                       
+         Current configuration                                         
+            Firmware version:          08.75.00.00                     
+            NVSRAM version:            N280X-875834-D01                
+         Pending configuration                                         
+            Firmware version:          None                            
+            NVSRAM version:            None                            
+            Transferred on:            None                            
+         Model name:                   2804                            
+         Board ID:                     2804                            
+         Manufacturer sub-model ID:    322                             
+         Product ID:                   INF-01-00                       
+         Revision:                     0875                            
+         Replacement part number:      E2800A-8GB-ISCSB                
+         Part number:                  111-03735+J1                    
+         Serial number:                042231007362                    
+         Date of manufacture:          4/23/23                         
+         Trunking supported:           No                              
+                                                                       
+         Data Cache                                                    
+            Total present:             4864 MB                         
+            Total used:                3328 MB                         
+         Data Cache Module                                             
+            Status:                    Optimal                         
+            Location:                  Controller A, Bay 1             
+            Capacity:                  4,096 MB                        
+            Replacement Part number:   Not Available                   
+            Manufacturer Part Number:  ST572128LSI24KS1SF              
+            Part Number:               Not Available                   
+            Serial number:             497                             
+            Manufacturer:              Smart Modular                   
+            Date of manufacture:       5/21/22                         
+            Shared:                    Yes                             
+            Revision Code:             0x00                            
+         Data Cache Module                                             
+            Status:                    Optimal                         
+            Location:                  Controller A, Bay 2             
+            Capacity:                  4,096 MB                        
+            Replacement Part number:   Not Available                   
+            Manufacturer Part Number:  ST572128LSI24KS1SF              
+            Part Number:               Not Available                   
+            Serial number:             4a4                             
+            Manufacturer:              Smart Modular                   
+            Date of manufacture:       5/21/22                         
+            Shared:                    Yes                             
+            Revision Code:             0x00                            
+         Processor cache:                                              
+            Total present:             1278 MB                         
+         Cache Backup Device                                           
+            Status:                    Optimal                         
+            Type:                      SATA flash drive                
+            Location:                  Controller A, Connector SATA 1  
+            Capacity:                  8,192 MB                        
+            Wear Life Used:            0%                              
+            Endurance Remaining:       100%                            
+            P/E Cycles:                29                              
+            Product ID:                SV9MST6D030GLM22                
+            Part number:               Not Available                   
+            Serial number:             SPG215005KK                     
+            Revision level:            FW11                            
+            Manufacturer:              SMART                           
+            Date of manufacture:       Not available                   
+         Host Interface Board                                          
+            Status:                    Optimal                         
+            Location:                  Bay 1                           
+            Type:                      iSCSI                           
+            Number of ports:           2                               
+            Board ID:                  1002                            
+            Replacement part number:   110-00529,                      
+            Part number:               110-00529+A0                    
+            Serial number:             042229065766                    
+            Date of manufacture:       Not available                   
+         Date/Time:                    7/6/25, 3:17:01 AM UTC          
+
+      Associated Volumes (* = Preferred Owner): 
+         veeam_gmm_jer*
+
+
+      Controller DNS/Network name:   target    
+         Remote login:               Disabled  
+
+      Domain Name System (DNS) configuration:  Automatic  
+         Primary DNS server:                   None       
+         Backup DNS server:                    None       
+
+      Network Time Protocol (NTP):  Disabled  
+
+      Ethernet port:                 1                                        
+         Link status:                Up                                       
+         MAC address:                d0:39:ea:9a:ad:a4                        
+         Negotiation mode:           Auto-negotiate                           
+            Port speed:              1000 Mbps                                
+            Duplex mode:             Full duplex                              
+         Network configuration:      Static                                   
+         IP address:                 x.x.x.x                            
+         Subnet mask:                255.255.255.0                            
+         Gateway:                    x.x.x.254                           
+                                                                              
+      Ethernet port:                 2                                        
+         Link status:                Down                                     
+         MAC address:                d0:39:ea:9a:ad:a5                        
+         Negotiation mode:           Auto-negotiate                           
+            Port speed:              Unknown                                  
+            Duplex mode:             Half duplex                              
+         IPv4 settings:              Enabled                                  
+            Network configuration:   Static                                   
+            IP address:              0.0.0.0                                  
+            Subnet mask:             0.0.0.0                                  
+            Gateway:                 x.x.x.254                           
+         IPv6 settings:              Enabled                                  
+            Auto-configuration:      Stateless                                
+            Local IP address:        0000:0000:0000:0000:0000:0000:0000:0000  
+                                                                              
+
+
+      Drive interface:        SAS                                 
+         Channel:             1                                   
+         Part type:           LSISAS3008    revision 172,689,152  
+            Status:           Up                                  
+         Maximum data rate:   12 Gbps                             
+         Current data rate:   12 Gbps                             
+
+      Drive interface:        SAS                                 
+         Channel:             2                                   
+         Part type:           LSISAS3008    revision 172,689,152  
+            Status:           Up                                  
+         Maximum data rate:   12 Gbps                             
+         Current data rate:   12 Gbps                             
+
+      Host interface:                                       iSCSI              
+         Host Interface Card(HIC):                          Baseboard          
+         Channel:                                           1                  
+         Port:                                              e0a                
+         Link status:                                       Connected          
+         MAC address:                                       d0:39:ea:9a:ad:aa  
+         Duplex mode:                                       Full duplex        
+         Current port speed:                                1000 Mbps          
+         Maximum port speed:                                10000 Mbps         
+         Configured FEC Mode:                               none               
+         Current FEC Mode:                                  none               
+         Supported FEC Modes:                               none               
+         iSCSI controller                                                      
+            Part number:                                    83xx               
+            Serial number:                                  d039ea9aada6       
+            Firmware revision:                              5.5.35.548         
+         TCP listening port:                                3260               
+         Maximum transmission unit:                         1500 bytes/frame   
+         ICMP PING responses:                               Enabled            
+         IPv4:                                              Enabled            
+            Network configuration:                          Static             
+            IP address:                                     10.10.20.5         
+               Configuration status:                        Configured         
+            Subnet mask:                                    255.255.255.0      
+            Gateway:                                        0.0.0.0            
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+         IPv6:                                              Disabled           
+            Auto-configuration:                             Enabled            
+            Local IP address:                               0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 1:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 2:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Router IP address:                              0:0:0:0:0:0:0:0    
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+            Hop limit:                                      64                 
+            Neighbor discovery                                                 
+               Reachable time:                              30000 ms           
+               Retransmit time:                             1000 ms            
+               Stale timeout:                               30000 ms           
+               Duplicate address detection transmit count:  1                  
+         Data Assurance (DA) capable:                       Yes                
+
+      Host interface:                                       iSCSI              
+         Host Interface Card(HIC):                          1                  
+         Channel:                                           4                  
+         Port:                                              e0d                
+         Link status:                                       Disconnected       
+         MAC address:                                       d0:39:ea:9a:cb:05  
+         Duplex mode:                                       Half duplex        
+         Current port speed:                                UNKNOWN            
+         Maximum port speed:                                10000 Mbps         
+         Configured FEC Mode:                               none               
+         Current FEC Mode:                                  none               
+         Supported FEC Modes:                               none               
+         iSCSI controller                                                      
+            Part number:                                    83xx               
+            Serial number:                                  d039ea9acb00       
+            Firmware revision:                              5.5.35.548         
+         TCP listening port:                                3260               
+         Maximum transmission unit:                         1500 bytes/frame   
+         ICMP PING responses:                               Enabled            
+         IPv4:                                              Enabled            
+            Network configuration:                          Static             
+            IP address:                                     x.x.x.x    
+               Configuration status:                        Unconfigured       
+            Subnet mask:                                    255.255.255.0      
+            Gateway:                                        0.0.0.0            
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+         IPv6:                                              Enabled            
+            Auto-configuration:                             Enabled            
+            Local IP address:                               0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 1:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 2:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Router IP address:                              0:0:0:0:0:0:0:0    
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+            Hop limit:                                      64                 
+            Neighbor discovery                                                 
+               Reachable time:                              30000 ms           
+               Retransmit time:                             1000 ms            
+               Stale timeout:                               30000 ms           
+               Duplicate address detection transmit count:  1                  
+         Data Assurance (DA) capable:                       Yes                
+
+      Host interface:                                       iSCSI              
+         Host Interface Card(HIC):                          1                  
+         Channel:                                           3                  
+         Port:                                              e0c                
+         Link status:                                       Disconnected       
+         MAC address:                                       d0:39:ea:9a:cb:04  
+         Duplex mode:                                       Half duplex        
+         Current port speed:                                UNKNOWN            
+         Maximum port speed:                                10000 Mbps         
+         Configured FEC Mode:                               none               
+         Current FEC Mode:                                  none               
+         Supported FEC Modes:                               none               
+         iSCSI controller                                                      
+            Part number:                                    83xx               
+            Serial number:                                  d039ea9acb00       
+            Firmware revision:                              5.5.35.548         
+         TCP listening port:                                3260               
+         Maximum transmission unit:                         1500 bytes/frame   
+         ICMP PING responses:                               Enabled            
+         IPv4:                                              Enabled            
+            Network configuration:                          Static             
+            IP address:                                     x.x.x.x    
+               Configuration status:                        Unconfigured       
+            Subnet mask:                                    255.255.255.0      
+            Gateway:                                        0.0.0.0            
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+         IPv6:                                              Enabled            
+            Auto-configuration:                             Enabled            
+            Local IP address:                               0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 1:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 2:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Router IP address:                              0:0:0:0:0:0:0:0    
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+            Hop limit:                                      64                 
+            Neighbor discovery                                                 
+               Reachable time:                              30000 ms           
+               Retransmit time:                             1000 ms            
+               Stale timeout:                               30000 ms           
+               Duplicate address detection transmit count:  1                  
+         Data Assurance (DA) capable:                       Yes                
+
+      Host interface:                                       iSCSI              
+         Host Interface Card(HIC):                          Baseboard          
+         Channel:                                           2                  
+         Port:                                              e0b                
+         Link status:                                       Disconnected       
+         MAC address:                                       d0:39:ea:9a:ad:ab  
+         Duplex mode:                                       Half duplex        
+         Current port speed:                                UNKNOWN            
+         Maximum port speed:                                10000 Mbps         
+         Configured FEC Mode:                               none               
+         Current FEC Mode:                                  none               
+         Supported FEC Modes:                               none               
+         iSCSI controller                                                      
+            Part number:                                    83xx               
+            Serial number:                                  d039ea9aada6       
+            Firmware revision:                              5.5.35.548         
+         TCP listening port:                                3260               
+         Maximum transmission unit:                         1500 bytes/frame   
+         ICMP PING responses:                               Enabled            
+         IPv4:                                              Enabled            
+            Network configuration:                          Static             
+            IP address:                                     x.x.x.x    
+               Configuration status:                        Unconfigured       
+            Subnet mask:                                    255.255.255.0      
+            Gateway:                                        0.0.0.0            
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+         IPv6:                                              Enabled            
+            Auto-configuration:                             Enabled            
+            Local IP address:                               0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 1:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 2:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Router IP address:                              0:0:0:0:0:0:0:0    
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+            Hop limit:                                      64                 
+            Neighbor discovery                                                 
+               Reachable time:                              30000 ms           
+               Retransmit time:                             1000 ms            
+               Stale timeout:                               30000 ms           
+               Duplicate address detection transmit count:  1                  
+         Data Assurance (DA) capable:                       Yes                
+
+      Controller in Shelf 99, Bay B
+       
+
+         Status:                       Online                          
+                                                                       
+         Current configuration                                         
+            Firmware version:          08.75.00.00                     
+            NVSRAM version:            N280X-875834-D01                
+         Pending configuration                                         
+            Firmware version:          None                            
+            NVSRAM version:            None                            
+            Transferred on:            None                            
+         Model name:                   2804                            
+         Board ID:                     2804                            
+         Manufacturer sub-model ID:    322                             
+         Product ID:                   INF-01-00                       
+         Revision:                     0875                            
+         Replacement part number:      E2800A-8GB-ISCSB                
+         Part number:                  111-03735+J1                    
+         Serial number:                042236007668                    
+         Date of manufacture:          4/23/23                         
+         Trunking supported:           No                              
+                                                                       
+         Data Cache                                                    
+            Total present:             4864 MB                         
+            Total used:                3328 MB                         
+         Data Cache Module                                             
+            Status:                    Optimal                         
+            Location:                  Controller B, Bay 3             
+            Capacity:                  4,096 MB                        
+            Replacement Part number:   Not Available                   
+            Manufacturer Part Number:  ST572128LSI24KS1SF              
+            Part Number:               Not Available                   
+            Serial number:             4aa                             
+            Manufacturer:              Smart Modular                   
+            Date of manufacture:       5/21/22                         
+            Shared:                    Yes                             
+            Revision Code:             0x00                            
+         Data Cache Module                                             
+            Status:                    Optimal                         
+            Location:                  Controller B, Bay 4             
+            Capacity:                  4,096 MB                        
+            Replacement Part number:   Not Available                   
+            Manufacturer Part Number:  ST572128LSI24KS1SF              
+            Part Number:               Not Available                   
+            Serial number:             49e                             
+            Manufacturer:              Smart Modular                   
+            Date of manufacture:       5/21/22                         
+            Shared:                    Yes                             
+            Revision Code:             0x00                            
+         Processor cache:                                              
+            Total present:             1278 MB                         
+         Cache Backup Device                                           
+            Status:                    Optimal                         
+            Type:                      SATA flash drive                
+            Location:                  Controller B, Connector SATA 1  
+            Capacity:                  8,192 MB                        
+            Wear Life Used:            1%                              
+            Endurance Remaining:       99%                             
+            P/E Cycles:                30                              
+            Product ID:                SV9MST6D030GLM22                
+            Part number:               Not Available                   
+            Serial number:             SPG215005G0                     
+            Revision level:            FW11                            
+            Manufacturer:              SMART                           
+            Date of manufacture:       Not available                   
+         Host Interface Board                                          
+            Status:                    Optimal                         
+            Location:                  Bay 1                           
+            Type:                      iSCSI                           
+            Number of ports:           2                               
+            Board ID:                  1002                            
+            Replacement part number:   110-00529,                      
+            Part number:               110-00529+A0                    
+            Serial number:             042229065668                    
+            Date of manufacture:       Not available                   
+         Date/Time:                    7/6/25, 3:17:03 AM UTC          
+
+      Associated Volumes (* = Preferred Owner): None
+
+
+      Controller DNS/Network name:   target    
+         Remote login:               Disabled  
+
+      Domain Name System (DNS) configuration:  Automatic  
+         Primary DNS server:                   None       
+         Backup DNS server:                    None       
+
+      Network Time Protocol (NTP):  Disabled  
+
+      Ethernet port:                 1                                        
+         Link status:                Up                                       
+         MAC address:                d0:39:ea:9c:d6:3a                        
+         Negotiation mode:           Auto-negotiate                           
+            Port speed:              1000 Mbps                                
+            Duplex mode:             Full duplex                              
+         Network configuration:      Static                                   
+         IP address:                 x.x.x.x                            
+         Subnet mask:                255.255.255.0                            
+         Gateway:                    x.x.x.254                           
+                                                                              
+      Ethernet port:                 2                                        
+         Link status:                Down                                     
+         MAC address:                d0:39:ea:9c:d6:3b                        
+         Negotiation mode:           Auto-negotiate                           
+            Port speed:              Unknown                                  
+            Duplex mode:             Half duplex                              
+         IPv4 settings:              Enabled                                  
+            Network configuration:   Static                                   
+            IP address:              0.0.0.0                                  
+            Subnet mask:             0.0.0.0                                  
+            Gateway:                 x.x.x.254                           
+         IPv6 settings:              Enabled                                  
+            Auto-configuration:      Stateless                                
+            Local IP address:        0000:0000:0000:0000:0000:0000:0000:0000  
+                                                                              
+
+
+      Drive interface:        SAS                                 
+         Channel:             1                                   
+         Part type:           LSISAS3008    revision 172,689,152  
+            Status:           Up                                  
+         Maximum data rate:   12 Gbps                             
+         Current data rate:   12 Gbps                             
+
+      Drive interface:        SAS                                 
+         Channel:             2                                   
+         Part type:           LSISAS3008    revision 172,689,152  
+            Status:           Up                                  
+         Maximum data rate:   12 Gbps                             
+         Current data rate:   12 Gbps                             
+
+      Host interface:                                       iSCSI              
+         Host Interface Card(HIC):                          1                  
+         Channel:                                           3                  
+         Port:                                              e0c                
+         Link status:                                       Disconnected       
+         MAC address:                                       d0:39:ea:9a:cd:74  
+         Duplex mode:                                       Half duplex        
+         Current port speed:                                UNKNOWN            
+         Maximum port speed:                                10000 Mbps         
+         Configured FEC Mode:                               none               
+         Current FEC Mode:                                  none               
+         Supported FEC Modes:                               none               
+         iSCSI controller                                                      
+            Part number:                                    83xx               
+            Serial number:                                  d039ea9acd70       
+            Firmware revision:                              5.5.35.548         
+         TCP listening port:                                3260               
+         Maximum transmission unit:                         1500 bytes/frame   
+         ICMP PING responses:                               Enabled            
+         IPv4:                                              Enabled            
+            Network configuration:                          Static             
+            IP address:                                     x.x.x.x    
+               Configuration status:                        Unconfigured       
+            Subnet mask:                                    255.255.255.0      
+            Gateway:                                        0.0.0.0            
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+         IPv6:                                              Enabled            
+            Auto-configuration:                             Enabled            
+            Local IP address:                               0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 1:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 2:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Router IP address:                              0:0:0:0:0:0:0:0    
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+            Hop limit:                                      64                 
+            Neighbor discovery                                                 
+               Reachable time:                              30000 ms           
+               Retransmit time:                             1000 ms            
+               Stale timeout:                               30000 ms           
+               Duplicate address detection transmit count:  1                  
+         Data Assurance (DA) capable:                       Yes                
+
+      Host interface:                                       iSCSI              
+         Host Interface Card(HIC):                          Baseboard          
+         Channel:                                           1                  
+         Port:                                              e0a                
+         Link status:                                       Connected          
+         MAC address:                                       d0:39:ea:9c:d6:40  
+         Duplex mode:                                       Full duplex        
+         Current port speed:                                1000 Mbps          
+         Maximum port speed:                                10000 Mbps         
+         Configured FEC Mode:                               none               
+         Current FEC Mode:                                  none               
+         Supported FEC Modes:                               none               
+         iSCSI controller                                                      
+            Part number:                                    83xx               
+            Serial number:                                  d039ea9cd63c       
+            Firmware revision:                              5.5.35.548         
+         TCP listening port:                                3260               
+         Maximum transmission unit:                         1500 bytes/frame   
+         ICMP PING responses:                               Enabled            
+         IPv4:                                              Enabled            
+            Network configuration:                          Static             
+            IP address:                                     10.10.20.6         
+               Configuration status:                        Configured         
+            Subnet mask:                                    255.255.255.0      
+            Gateway:                                        0.0.0.0            
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+         IPv6:                                              Disabled           
+            Auto-configuration:                             Enabled            
+            Local IP address:                               0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 1:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 2:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Router IP address:                              0:0:0:0:0:0:0:0    
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+            Hop limit:                                      64                 
+            Neighbor discovery                                                 
+               Reachable time:                              30000 ms           
+               Retransmit time:                             1000 ms            
+               Stale timeout:                               30000 ms           
+               Duplicate address detection transmit count:  1                  
+         Data Assurance (DA) capable:                       Yes                
+
+      Host interface:                                       iSCSI              
+         Host Interface Card(HIC):                          Baseboard          
+         Channel:                                           2                  
+         Port:                                              e0b                
+         Link status:                                       Disconnected       
+         MAC address:                                       d0:39:ea:9c:d6:41  
+         Duplex mode:                                       Half duplex        
+         Current port speed:                                UNKNOWN            
+         Maximum port speed:                                10000 Mbps         
+         Configured FEC Mode:                               none               
+         Current FEC Mode:                                  none               
+         Supported FEC Modes:                               none               
+         iSCSI controller                                                      
+            Part number:                                    83xx               
+            Serial number:                                  d039ea9cd63c       
+            Firmware revision:                              5.5.35.548         
+         TCP listening port:                                3260               
+         Maximum transmission unit:                         1500 bytes/frame   
+         ICMP PING responses:                               Enabled            
+         IPv4:                                              Enabled            
+            Network configuration:                          Static             
+            IP address:                                     x.x.x.x    
+               Configuration status:                        Unconfigured       
+            Subnet mask:                                    255.255.255.0      
+            Gateway:                                        0.0.0.0            
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+         IPv6:                                              Enabled            
+            Auto-configuration:                             Enabled            
+            Local IP address:                               0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 1:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 2:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Router IP address:                              0:0:0:0:0:0:0:0    
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+            Hop limit:                                      64                 
+            Neighbor discovery                                                 
+               Reachable time:                              30000 ms           
+               Retransmit time:                             1000 ms            
+               Stale timeout:                               30000 ms           
+               Duplicate address detection transmit count:  1                  
+         Data Assurance (DA) capable:                       Yes                
+
+      Host interface:                                       iSCSI              
+         Host Interface Card(HIC):                          1                  
+         Channel:                                           4                  
+         Port:                                              e0d                
+         Link status:                                       Disconnected       
+         MAC address:                                       d0:39:ea:9a:cd:75  
+         Duplex mode:                                       Half duplex        
+         Current port speed:                                UNKNOWN            
+         Maximum port speed:                                10000 Mbps         
+         Configured FEC Mode:                               none               
+         Current FEC Mode:                                  none               
+         Supported FEC Modes:                               none               
+         iSCSI controller                                                      
+            Part number:                                    83xx               
+            Serial number:                                  d039ea9acd70       
+            Firmware revision:                              5.5.35.548         
+         TCP listening port:                                3260               
+         Maximum transmission unit:                         1500 bytes/frame   
+         ICMP PING responses:                               Enabled            
+         IPv4:                                              Enabled            
+            Network configuration:                          Static             
+            IP address:                                     x.x.x.x    
+               Configuration status:                        Unconfigured       
+            Subnet mask:                                    255.255.255.0      
+            Gateway:                                        0.0.0.0            
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+         IPv6:                                              Enabled            
+            Auto-configuration:                             Enabled            
+            Local IP address:                               0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 1:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Routable IP address 2:                          0:0:0:0:0:0:0:0    
+               Configuration status:                        Unconfigured       
+            Router IP address:                              0:0:0:0:0:0:0:0    
+            Ethernet priority:                              Disabled           
+               Priority:                                    0                  
+            Virtual LAN (VLAN):                             Disabled           
+               VLAN ID:                                     0                  
+            Hop limit:                                      64                 
+            Neighbor discovery                                                 
+               Reachable time:                              30000 ms           
+               Retransmit time:                             1000 ms            
+               Stale timeout:                               30000 ms           
+               Duplicate address detection transmit count:  1                  
+         Data Assurance (DA) capable:                       Yes                
+
+DRIVES------------------------------
+
+SUMMARY
+   Number of drives: 12
+      Current media type(s): Hard Disk Drive (12)
+      Current interface type(s): SAS (12)
+      Drive capabilities: Data Assurance (DA) (12)
+
+   BASIC:
+
+      SHELF, BAY  STATUS   CAPACITY      MEDIA TYPE       INTERFACE TYPE  CURRENT DATA RATE  PRODUCT ID       FIRMWARE VERSION  CAPABILITIES  
+      99,    0    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    1    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    2    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    3    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    4    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    5    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    6    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    7    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    8    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    9    Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    10   Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+      99,    11   Optimal  7,325.351 GB  Hard Disk Drive  SAS             12 Gbps            HUS728T8TAL5204  NE01              DA            
+
+   DRIVE CHANNELS (Controller A):
+
+      SHELF, BAY  PREFERRED CHANNEL  REDUNDANT CHANNEL  
+      99,    0    1                  2                  
+      99,    1    2                  1                  
+      99,    2    1                  2                  
+      99,    3    2                  1                  
+      99,    4    1                  2                  
+      99,    5    2                  1                  
+      99,    6    1                  2                  
+      99,    7    2                  1                  
+      99,    8    1                  2                  
+      99,    9    2                  1                  
+      99,    10   1                  2                  
+      99,    11   2                  1                  
+
+
+HOT SPARE COVERAGE:
+   The following volume groups are not protected: All volume groups are protected or there are no volume groups
+   Total hot spare drives: 0
+
+      Standby:  0  
+      In use:   0  
+
+
+   DETAILS
+   Drive at Shelf 99, Bay 0
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:67:74:e0:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         1            
+      1         2            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUWUGM             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 1
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:67:66:bc:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         2            
+      1         1            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUVW8M             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 2
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:66:e9:7c:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         1            
+      1         2            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHULJPM             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 3
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:66:ef:58:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         2            
+      1         1            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHULXTM             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 4
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:67:7a:48:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         1            
+      1         2            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUX5MM             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 5
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:67:73:4c:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         2            
+      1         1            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUWR6M             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 6
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:67:75:04:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         1            
+      1         2            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUWUSM             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 7
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:66:a9:ac:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         2            
+      1         1            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUG8YM             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 8
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:67:7a:08:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         1            
+      1         2            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUX53M             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 9
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:66:e7:8c:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         2            
+      1         1            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHULDPM             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 10
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Assigned                                         
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,319.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:67:0a:a8:00:00:00:00:00:00:00:00  
+      Associated disk pool:    pool0                                            
+
+
+      Port      Channel      
+      0         1            
+      1         2            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUNS5M             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+   Drive at Shelf 99, Bay 11
+    
+
+      Status:                  Optimal                                          
+                                                                                
+      Mode:                    Unassigned                                       
+      Raw capacity:            7,325.351 GB                                     
+      Usable capacity:         7,324.851 GB                                     
+      World-wide identifier:   50:00:cc:a0:c6:67:67:40:00:00:00:00:00:00:00:00  
+
+
+      Port      Channel      
+      0         2            
+      1         1            
+
+
+      Media type:                     Hard Disk Drive      
+      Interface type:                 SAS                  
+      Drive path redundancy:          OK                   
+                                                           
+      Drive capabilities:             Data Assurance (DA)  
+                                                           
+      Security capable:               No                   
+      Secure-Enabled:                 No                   
+      Read/write accessible:          Yes                  
+      Drive security key identifier:  Not Applicable       
+                                                           
+      Data Assurance (DA) capable:    Yes                  
+                                                           
+      Speed:                          7,200 RPM            
+      Current data rate:              12 Gbps              
+      Logical sector size:            512 bytes            
+      Physical sector size:           4096 bytes           
+      Product ID:                     HUS728T8TAL5204      
+      Drive Firmware:                 NE01                 
+      Serial number:                  VYHUVXAM             
+      Manufacturer:                   HGST                 
+      Date of manufacture:            May 13, 2021         
+
+DRIVE CHANNELS----------------------------
+
+   SUMMARY
+
+      CHANNEL  CHANNEL TYPE  CTRL A LINK STATUS  CTRL B LINK STATUS  
+      1        Internal      Up                  Up                  
+      2        Internal      Up                  Up                  
+
+   DETAILS
+
+      DRIVE CHANNEL 1
+
+         Channel Type: Internal
+         Max. Rate: 12 Gbps
+         Current Rate:
+            Controller A : 12 Gbps
+            Controller B : 12 Gbps
+         Link Status:
+            Controller A : Up
+            Controller B : Up
+         Rate Control: Switched
+
+         DRIVE COUNTS
+
+            Total number of attached drives: 12
+            Connected to: Controller A
+               Attached drives: 12
+                  Drive shelf: 99 (12 drives)
+
+            CUMULATIVE ERROR COUNTS
+
+               Controller A
+
+                  Baseline time set:               9/14/23, 5:16:04 AM  
+                  Sample period (days, hh:mm:ss):  660 days, 22:00:57   
+                  Controller detected errors:      0                    
+                  Drive detected errors:           0                    
+                  Timeout errors:                  0                    
+                  Total I/O count:                 14085366             
+
+               Controller B
+
+                  Baseline time set:               9/14/23, 5:16:04 AM  
+                  Sample period (days, hh:mm:ss):  660 days, 22:00:58   
+                  Controller detected errors:      0                    
+                  Drive detected errors:           0                    
+                  Timeout errors:                  0                    
+                  Total I/O count:                 232400               
+
+      DRIVE CHANNEL 2
+
+         Channel Type: Internal
+         Max. Rate: 12 Gbps
+         Current Rate:
+            Controller A : 12 Gbps
+            Controller B : 12 Gbps
+         Link Status:
+            Controller A : Up
+            Controller B : Up
+         Rate Control: Switched
+
+         DRIVE COUNTS
+
+            Total number of attached drives: 12
+            Connected to: Controller B
+               Attached drives: 12
+                  Drive shelf: 99 (12 drives)
+
+            CUMULATIVE ERROR COUNTS
+
+               Controller A
+
+                  Baseline time set:               9/14/23, 5:16:04 AM  
+                  Sample period (days, hh:mm:ss):  660 days, 22:00:57   
+                  Controller detected errors:      0                    
+                  Drive detected errors:           0                    
+                  Timeout errors:                  0                    
+                  Total I/O count:                 11966884             
+
+               Controller B
+
+                  Baseline time set:               9/14/23, 5:16:04 AM  
+                  Sample period (days, hh:mm:ss):  660 days, 22:00:58   
+                  Controller detected errors:      0                    
+                  Drive detected errors:           0                    
+                  Timeout errors:                  0                    
+                  Total I/O count:                 232388               
+
+   CABLE CONNECTIONS
+
+      No external connections to view  
+
+SHELVES------------------------------
+ Controller/Drive Shelf 99 Overall Component Information
+
+
+
+         Shelf path redundancy:  OK               
+         Current drive types:    SAS              
+         Product ID:             DE212C           
+         Part number:            E2812            
+         Serial number:          792242000748     
+         Date of manufacture:    Not Available    
+
+
+ Batteries Detected: 2
+
+
+
+         Battery status:              Optimal             
+         Location:                    Controller A        
+         Age:                         804 days            
+         Last learn cycle:            7/3/25              
+         Next learn cycle:            8/28/25             
+         Weeks between learn cycles:  8                   
+         Part number:                 PN 271-00061+B0     
+         Serial number:               SN SU22681557SO     
+         Date of manufacture:         6/1/22              
+
+
+         Battery status:              Optimal             
+         Location:                    Controller B        
+         Age:                         804 days            
+         Last learn cycle:            7/3/25              
+         Next learn cycle:            8/28/25             
+         Weeks between learn cycles:  8                   
+         Part number:                 PN 271-00061+B0     
+         Serial number:               SN SU22681482SO     
+         Date of manufacture:         6/1/22              
+
+
+
+ Power-Fan Canisters Detected:  2
+
+
+
+         Power-fan canister (Left) status:  Optimal          
+         Part number:                       114-00148+G1     
+         Serial number:                     PSQ094223801833  
+         Date of manufacture:               Not Available    
+
+
+         Power-fan canister (Right) status:  Optimal          
+         Part number:                        114-00148+G1     
+         Serial number:                      PSQ094223801787  
+         Date of manufacture:                Not Available    
+
+
+       Power Supplies Detected:  2
+
+
+
+               Power supply status:  Optimal          
+               Location:             Left             
+               Part number:          114-00148+G1     
+               Serial number:        PSQ094223801833  
+               Date of manufacture:  Not Available    
+
+
+               Power supply status:  Optimal          
+               Location:             Right            
+               Part number:          114-00148+G1     
+               Serial number:        PSQ094223801787  
+               Date of manufacture:  Not Available    
+
+
+
+       Fans Detected:  4
+
+
+
+               Fan Status:  Optimal  
+               Location:    Left     
+
+
+               Fan Status:  Optimal  
+               Location:    Left     
+
+
+               Fan Status:  Optimal  
+               Location:    Right    
+
+
+               Fan Status:  Optimal  
+               Location:    Right    
+
+
+
+
+ Temperature Sensors Detected:  6
+
+
+
+         Temperature sensor status:  Optimal              
+         Location:                   Controller A, Bay 2  
+
+
+         Temperature sensor status:  Optimal              
+         Location:                   Controller A, Bay 1  
+
+
+         Temperature sensor status:  Optimal              
+         Location:                   Controller B, Bay 2  
+
+
+         Temperature sensor status:  Optimal              
+         Location:                   Controller B, Bay 1  
+
+
+         Temperature sensor status:  Optimal                    
+         Location:                   Power-fan canister (Left)  
+
+
+         Temperature sensor status:  Optimal                     
+         Location:                   Power-fan canister (Right)  
+
+
+
+

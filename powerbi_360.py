@@ -28,7 +28,9 @@ Bulk mode  : python powerbi_360.py --serials 792349000111,951946000252
              python powerbi_360.py --raw-dir raw
              Same bulk behavior, recursively scanning raw/ for .txt/.log files
              and extracting every serial from lines like:
-             "System Serial Number: 951946000252 (prlpr01)"
+             "System Serial Number: 951946000252 (prlpr01)"   (ONTAP)
+             "Chassis Serial Number: 792242000748"           (E-Series/SANtricity
+                                                              storage array profile)
 
 Options
 -------
@@ -50,7 +52,8 @@ Options
   --serials-file FILE  Path to a text file with one serial number per line to
                    process in bulk (overrides --serials)
   --raw-dir DIR    Directory to recursively scan for .txt/.log files containing
-                   lines like 'System Serial Number: 951946000252 (host)';
+                   lines like 'System Serial Number: 951946000252 (host)'
+                   (ONTAP) or 'Chassis Serial Number: 792242000748' (E-Series);
                    every serial found is processed in bulk (overrides --serials;
                    --serials-file takes precedence if both are given)
   --field NAME     Column/field name(s) to scrape, space-separated for multiple
@@ -162,7 +165,9 @@ def is_session_saved() -> bool:
     return (PROFILE_DIR / LOGIN_MARKER).exists()
 
 
-_SERIAL_NUMBER_LINE = re.compile(r"System Serial Number:\s*(\S+)", re.I)
+# ONTAP: "System Serial Number: 951946000252 (host)"
+# E-Series / SANtricity storage array profile: "Chassis Serial Number:   792242000748"
+_SERIAL_NUMBER_LINE = re.compile(r"(?:System|Chassis) Serial Number:[ \t]*(\S+)", re.I)
 
 _BOM_ENCODINGS = [
     (b"\xff\xfe", "utf-16-le"),
@@ -187,7 +192,8 @@ def _read_text_any_encoding(path: Path) -> str:
 
 def extract_serials_from_raw_dir(raw_dir: str) -> list[str]:
     """Recursively scan raw_dir for .txt/.log files and pull out every serial
-    number from lines like 'System Serial Number: 951946000252 (host)'.
+    number from lines like 'System Serial Number: 951946000252 (host)' (ONTAP)
+    or 'Chassis Serial Number: 792242000748' (E-Series/SANtricity profile).
 
     Returns unique serials in first-seen order, sorted by file path so runs
     are reproducible.
@@ -726,7 +732,8 @@ def main():
         "--raw-dir",
         default=None,
         help="Directory to recursively scan for .txt/.log files containing lines like "
-        "'System Serial Number: 951946000252 (host)'; every serial found is processed "
+        "'System Serial Number: 951946000252 (host)' (ONTAP) or "
+        "'Chassis Serial Number: 792242000748' (E-Series/SANtricity); every serial found is processed "
         "in bulk (overrides --serials; --serials-file takes precedence if both are given)",
     )
     parser.add_argument(
