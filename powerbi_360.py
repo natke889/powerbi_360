@@ -57,7 +57,8 @@ Options
                    every serial found is processed in bulk (overrides --serials;
                    --serials-file takes precedence if both are given)
   --field NAME     Column/field name(s) to scrape, space-separated for multiple
-                   (default: Ph6, Status, Owner Customer Name, Hw End Of Support Date,
+                   (default: Ph6, Status, Owner Customer Name, Marketing Part Number,
+                   Hw End Of Support Date,
                    Hw Or Sw Service Or Warranty End Date, Hardware Service End Date,
                    Software Service End Date)
   --url URL        Power BI report URL (default: read from config.ini's
@@ -743,6 +744,7 @@ def main():
             "Ph6",
             "Status",
             "Owner Customer Name",
+            "Marketing Part Number",
             "Hw End Of Support Date",
             "Hw Or Sw Service Or Warranty End Date",
             "Hardware Service End Date",
